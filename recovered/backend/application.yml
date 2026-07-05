@@ -1,0 +1,44 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: trade-backend
+  datasource:
+    # 数据库密码/连接走环境变量注入，带本地开发默认值（详见 backend/docker-compose.yml）
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/trade_platform}
+    username: ${DB_USER:trade}
+    password: ${DB_PASSWORD:trade}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update          # 开发期自动建表（生产应改 validate + Flyway）
+    show-sql: true              # 调试：打印 SQL
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+  jackson:
+    default-property-inclusion: non_null
+
+# Swagger / OpenAPI
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: alpha
+    tags-sorter: alpha
+  api-docs:
+    path: /v3/api-docs
+
+# CORS 允许的前端来源（阶段3联调用）
+app:
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:3000}
+  jwt:
+    # !!! 生产务必用环境变量覆盖为足够随机的 32+ 字节密钥 !!!
+    secret: ${JWT_SECRET:dev-only-secret-change-in-prod-please-32bytes-min}
+    expires-hours: ${JWT_EXPIRES_HOURS:24}
+
+logging:
+  level:
+    org.hibernate.SQL: debug

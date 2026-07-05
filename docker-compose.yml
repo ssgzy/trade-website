@@ -1,0 +1,61 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: trade_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: trade_platform
+      POSTGRES_USER: trade
+      POSTGRES_PASSWORD: trade
+    ports:
+      - "5432:5432"
+    volumes:
+      - trade_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trade -d trade_platform"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    image: trade-backend:recovered
+    container_name: trade_backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/trade_platform
+      DB_USER: trade
+      DB_PASSWORD: trade
+      JWT_SECRET: change-me-before-public-deploy-change-me-before-public-deploy
+      JWT_EXPIRES_HOURS: "24"
+      ADMIN_PASSWORD: admin
+      JAVA_OPTS: -Xms128m -Xmx512m
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    image: trade-frontend:recovered
+    container_name: trade_frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: 0.0.0.0
+      NEXT_TELEMETRY_DISABLED: "1"
+      INTERNAL_API_BASE_URL: http://backend:8080
+    ports:
+      - "3000:3000"
+
+volumes:
+  trade_pgdata:
+

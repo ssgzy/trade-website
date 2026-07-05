@@ -1,0 +1,41 @@
+{
+  "components/dashboard/DashGlobe.tsx -> @/components/home/GlobeCanvas": {
+    "id": 34474,
+    "files": [
+      "static/chunks/b055d1fb.8407e9925c171bd5.js",
+      "static/chunks/bd904a5c.05682ca19b400b44.js",
+      "static/chunks/b536a0f1.acac92b4d3c6a1ad.js",
+      "static/chunks/8ffc485e.226af59e42dbddd5.js",
+      "static/chunks/5e094596.629ed52d72f4f14d.js",
+      "static/chunks/4213.1c70e6861f6ce399.js",
+      "static/chunks/4474.688b76b79f540b94.js",
+      "static/chunks/5346.6abeb3b21c9d388b.js"
+    ]
+  },
+  "components/events/EventMapLoader.tsx -> ./EventMap": {
+    "id": 50964,
+    "files": [
+      "static/chunks/d0deef33.3ebdc394fa4975d2.js",
+      "static/chunks/964.3b42039b5cc45ff1.js"
+    ]
+  },
+  "components/home/HeroGlobe.tsx -> ./GlobeCanvas": {
+    "id": 34474,
+    "files": [
+      "static/chunks/b055d1fb.8407e9925c171bd5.js",
+      "static/chunks/bd904a5c.05682ca19b400b44.js",
+      "static/chunks/b536a0f1.acac92b4d3c6a1ad.js",
+      "static/chunks/8ffc485e.226af59e42dbddd5.js",
+      "static/chunks/5e094596.629ed52d72f4f14d.js",
+      "static/chunks/4213.1c70e6861f6ce399.js",
+      "static/chunks/4474.688b76b79f540b94.js"
+    ]
+  },
+  "lib/api/http.ts -> @/components/ui/toast": {
+    "id": 84830,
+    "files": [
+      "static/chunks/1181-f6ec003211356e7e.js",
+      "static/chunks/4830.f7a7faff4af78705.js"
+    ]
+  }
+}

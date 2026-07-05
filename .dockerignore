@@ -1,0 +1,11 @@
+.git
+.DS_Store
+
+node_modules
+docker-recovery/frontend-app/node_modules
+docker-recovery/trade-images.tar
+
+claude-history
+tmp
+*.log
+

@@ -1,0 +1,5 @@
+- [视觉升级（Stripe 方向）](visual-upgrade-stripe.md) — 主题翻转架构 + 分批进度（批次1已完成，等用户确认基调）
+- [后端本地环境](backend-local-env.md) — JDK17/Maven/Docker + 开发用 Postgres 连接参数与启停
+- [前端接后端](frontend-api-integration.md) — 阶段3 lib/api 请求层 + 分批接入（3 批全完成：浏览/写入/账户）
+- [管理端 /admin](admin-panel.md) — 阶段4 后台 UI（独立壳+表格+表单，套 §4.10 管理 API，已验收）
+- [部署镜像](deploy-images.md) — 阶段5 生产 Docker 镜像(arm64) + 同域反代 SSR/浏览器 baseURL 设计

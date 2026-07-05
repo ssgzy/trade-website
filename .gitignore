@@ -1,0 +1,24 @@
+# macOS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime dependencies
+node_modules/
+docker-recovery/frontend-app/node_modules/
+
+# Large local recovery artifacts kept outside GitHub
+docker-recovery/trade-images.tar
+*.tar
+
+# Raw assistant transcripts can contain private machine context.
+# Curated project memory is copied into docs/memory instead.
+claude-history/
+
+# Logs and temp
+*.log
+tmp/
+.env
+.env.*
+!.env.example
+
