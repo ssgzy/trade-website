@@ -1,0 +1,17 @@
+[
+  {"id":"v1","title":"3000㎡ 自动化注塑车间实拍｜未下单先验厂","supplierId":"s1","country":"CN","industry":"塑料制品","category":"factory","productId":"p1","cover":"","likes":1342,"live":false},
+  {"id":"v2","title":"LED 路灯 IP66 防水测试全过程","supplierId":"s2","country":"CN","industry":"照明","category":"test","productId":"p2","cover":"","likes":980,"live":false},
+  {"id":"v3","title":"[直播中] 哈萨克斯坦买家专场 · 建材选品会","supplierId":"s3","country":"KZ","industry":"建材","category":"live","cover":"","likes":0,"live":true,"liveViewers":1820},
+  {"id":"v4","title":"全自动纺织产线 · 日产 5 万米","supplierId":"s4","country":"CN","industry":"纺织","category":"line","productId":"p4","cover":"","likes":1105,"live":false},
+  {"id":"v5","title":"机电出口包装与集货实拍","supplierId":"s5","country":"CN","industry":"机电","category":"factory","productId":"p5","cover":"","likes":612,"live":false},
+  {"id":"v6","title":"迪拜海外仓 · 一件代发流程","supplierId":"s6","country":"AE","industry":"物流","category":"factory","cover":"","likes":705,"live":false},
+  {"id":"v7","title":"五金工具批量质检 · 出口欧洲标准","supplierId":"s5","country":"CN","industry":"机电","category":"test","productId":"p5","cover":"","likes":1280,"live":false},
+  {"id":"v8","title":"陶瓷生产线 720°全景巡厂","supplierId":"s1","country":"CN","industry":"建材","category":"line","productId":"p1","cover":"","likes":860,"live":false},
+  {"id":"v9","title":"[直播中] 义乌小商品选品专场","supplierId":"s4","country":"CN","industry":"轻工","category":"live","cover":"","likes":0,"live":true,"liveViewers":2140},
+  {"id":"v10","title":"光伏组件耐候测试实录","supplierId":"s2","country":"CN","industry":"照明","category":"test","productId":"p2","cover":"","likes":1530,"live":false},
+  {"id":"v11","title":"莫斯科海外仓发货实拍","supplierId":"s6","country":"AE","industry":"物流","category":"factory","cover":"","likes":640,"live":false},
+  {"id":"v12","title":"全自动针织产线 · 换色工艺","supplierId":"s4","country":"CN","industry":"纺织","category":"line","productId":"p4","cover":"","likes":910,"live":false},
+  {"id":"v13","title":"[直播中] 哈萨克斯坦建材买家专场","supplierId":"s3","country":"KZ","industry":"建材","category":"live","cover":"","likes":0,"live":true,"liveViewers":1240},
+  {"id":"v14","title":"注塑模具开模到成品全流程","supplierId":"s1","country":"CN","industry":"塑料制品","category":"factory","productId":"p1","cover":"","likes":1120,"live":false},
+  {"id":"v15","title":"LED 驱动电源老化测试 24h","supplierId":"s2","country":"CN","industry":"照明","category":"test","productId":"p2","cover":"","likes":770,"live":false}
+]

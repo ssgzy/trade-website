@@ -20,6 +20,8 @@ The original project and docs are still marked as trashed in Google Drive metada
 
 | File | Drive ID | Link |
 | --- | --- | --- |
+| 系统设计文档_阶段0_backend_design.md | `1jn5uOE1552r4zjEdskJOhAL9iLVkzTKd` | https://drive.google.com/file/d/1jn5uOE1552r4zjEdskJOhAL9iLVkzTKd/view |
+| 系统设计文档_阶段4_管理端admin_spec.md | `1gfs68XA7AsPv_X64_LV7mvC39oQAg_VL` | https://drive.google.com/file/d/1gfs68XA7AsPv_X64_LV7mvC39oQAg_VL/view |
 | 跨境B2B数贸平台_PRD_v2.md | `1-sZRh6DxwGHadYP2ViJcky2coJzjVf9l` | https://drive.google.com/file/d/1-sZRh6DxwGHadYP2ViJcky2coJzjVf9l/view |
 | 跨境B2B数贸平台_01_地基_foundation.md | `1uO_Y8E4EK8r6iKPKHyuqxmb7YjzQCh7r` | https://drive.google.com/file/d/1uO_Y8E4EK8r6iKPKHyuqxmb7YjzQCh7r/view |
 | 跨境B2B数贸平台_02_首页_home.md | `1PbEanMgldieSb_reFxKAqtIn15HXPcyx` | https://drive.google.com/file/d/1PbEanMgldieSb_reFxKAqtIn15HXPcyx/view |
@@ -33,6 +35,21 @@ The original project and docs are still marked as trashed in Google Drive metada
 | 跨境B2B数贸平台_10_精细打磨_polish.md | `1fanJn-d0KNsgyyUs_qAZwYfz0l4tL_xg` | https://drive.google.com/file/d/1fanJn-d0KNsgyyUs_qAZwYfz0l4tL_xg/view |
 | 跨境B2B数贸平台_地球重做_globe_v2.md | `1IjIbiNX4pvfo29RARcFIxyVa6RcOFDzB` | https://drive.google.com/file/d/1IjIbiNX4pvfo29RARcFIxyVa6RcOFDzB/view |
 | 跨境B2B数贸平台_视觉升级_stripe风_visual.md | `1bGxXGPPqCsnEXWOv271FL3rpynb8WQg7` | https://drive.google.com/file/d/1bGxXGPPqCsnEXWOv271FL3rpynb8WQg7/view |
+
+## Source Folders
+
+| Folder/File | Drive ID | Status |
+| --- | --- | --- |
+| Trade Website/app | `11NzSMEwXPutmpF7gAzwEWsg8lpN59gGF` | trashed |
+| Trade Website/components | `1USmWeY4yYyhwM_gOdv5AzxpMdIndHvFJ` | trashed |
+| Trade Website/lib | `18fIUxOskWnlS_KM5vgjmPdlPkzJDxLUO` | trashed |
+| Trade Website/data | `1NGxscZSWoZWaEpJYrWQf21x2XkMDWHc2` | trashed |
+| Trade Website/i18n | `1WtOiBuptgkwGY3DopVBNtvVBxcBLXCMp` | trashed |
+| Trade Website/public | `1zp851j0HEQqLhtTRDhQTsZkcF5cuWjOi` | trashed |
+| Trade Website/backend | `1WqDBw5ulaiedzTY-wA_PvJClEFxoFU50` | trashed |
+| Trade Website/package.json | `19KTBFW4L9myo64YNuyQq8rCxeXB-G5E5` | trashed |
+| Trade Website/CLAUDE.md | `1ZxJ_fZMiU9p-naPBCotA_k68Xag3HDtu` | trashed |
+| Trade Website/Dockerfile | `1nAjBG71t8BTYC74LkD4g1Kd4Uir8OtpC` | trashed |
 
 ## Recovery Steps
 

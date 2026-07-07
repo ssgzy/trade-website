@@ -1,0 +1,695 @@
+{
+  "brand": {
+    "full": "香港欧亚国际总商会 · 数贸平台",
+    "short": "欧亚数贸"
+  },
+  "nav": {
+    "discover": "发现",
+    "market": "供应市场",
+    "match": "智能匹配",
+    "events": "展会会议",
+    "dashboard": "数据大屏",
+    "news": "资讯",
+    "about": "关于"
+  },
+  "role": {
+    "demand": "我是买家",
+    "supply": "我是卖家"
+  },
+  "pages": {
+    "home": "首页",
+    "trade": "交易与交付",
+    "join": "双端入驻",
+    "auth": "登录 / 注册",
+    "workspace": "工作台",
+    "supplier": "供应商",
+    "marketItem": "商品详情",
+    "eventItem": "展会详情",
+    "newsItem": "资讯详情"
+  },
+  "common": {
+    "login": "登录/注册",
+    "loginGateTitle": "请先登录",
+    "loginGateDesc": "该页面需要登录后查看你的询盘、订单等数据。",
+    "goLogin": "去登录",
+    "allRegions": "全部地区",
+    "viewAll": "查看全部",
+    "building": "板块建设中",
+    "backHome": "返回首页",
+    "notFoundTitle": "页面走丢了",
+    "notFoundDesc": "你访问的页面不存在或已下线。试试这些入口：",
+    "search": "搜索",
+    "notifications": "通知",
+    "language": "语言",
+    "region": "地区",
+    "menu": "菜单",
+    "theme": "主题",
+    "themeDark": "深色",
+    "themeLight": "浅色"
+  },
+  "regions": {
+    "core": "核心枢纽",
+    "centralAsia": "中亚 / 俄语区",
+    "europe": "东欧 / 中欧",
+    "caucasus": "高加索",
+    "westAsia": "西亚 / 中东",
+    "seAsia": "东南亚",
+    "other": "其他",
+    "eastAsia": "供给端"
+  },
+  "notifCat": {
+    "公告": "公告",
+    "政策": "政策",
+    "资讯": "资讯",
+    "交易": "交易",
+    "展会": "展会",
+    "审核": "审核",
+    "活动": "活动"
+  },
+  "notif": {
+    "title": "通知",
+    "markAllRead": "全部已读",
+    "viewAll": "查看全部",
+    "empty": "暂无通知",
+    "loginHint": "登录后查看你的通知"
+  },
+  "news": {
+    "title": "公告与资讯",
+    "subtitle": "平台动态、政策法规与行业洞察",
+    "tab": {
+      "all": "全部",
+      "公告": "平台公告",
+      "政策": "政策法规",
+      "资讯": "行业资讯",
+      "活动": "活动"
+    },
+    "row": { "top": "置顶", "readMore": "阅读全文" },
+    "aside": { "hot": "热门 / 最新", "upcomingEvents": "近期展会" },
+    "resultCount": "{n} 篇",
+    "empty": { "title": "暂无相关资讯", "desc": "切换其他分类看看。" }
+  },
+  "article": {
+    "share": "分享",
+    "shareCopied": "链接已复制（演示）",
+    "related": "相关文章",
+    "back": "返回资讯",
+    "source": "来源：平台编辑部（占位）"
+  },
+  "home": {
+    "hero": {
+      "badge": "跨境数贸平台",
+      "title": "生意无边界 · 连接全球供需",
+      "subtitle": "视频驱动的跨境数字贸易平台，展示、匹配、交易、交付全链路在线",
+      "trust": "已覆盖 {countries} 国 · {merchants} 家商户",
+      "cta": {
+        "demand": { "primary": "开始采购", "secondary": "发布采购需求" },
+        "supply": { "primary": "免费入驻", "secondary": "上传工厂视频" }
+      }
+    },
+    "countryStrip": { "title": "已连接 30 国 · 持续拓展一带一路全球市场" },
+    "cap": {
+      "title": "四大核心能力，重构跨境贸易",
+      "subtitle": "从看见工厂到货款两清，全链路在线闭环",
+      "more": "了解更多",
+      "video": { "title": "短视频动态展示", "desc": "工厂、产线、产品、验厂，竖屏沉浸式呈现，眼见为实。" },
+      "match": { "title": "AI 智能供需匹配", "desc": "自然语言描述需求，「货找人」自动派单给对的供应商。" },
+      "trade": { "title": "一站式自动交易", "desc": "询盘、报价、合同、结算，线上一站完成，全程留痕。" },
+      "deliver": { "title": "全链路智能交付", "desc": "集货、运输、通关、保险，四流合一可视化跟踪。" }
+    },
+    "video": { "title": "真实工厂 · 眼见为实", "enter": "进入发现" },
+    "stats": {
+      "title": "平台实时概览",
+      "countries": "覆盖国家",
+      "merchants": "入驻商户",
+      "products": "在线商品",
+      "gmv": "累计撮合"
+    },
+    "events": { "title": "近期展会与商务对接", "viewAll": "查看全部展会" },
+    "trust": {
+      "title": "为什么选择我们",
+      "subtitle": "把信任做进每一个环节",
+      "factory": { "title": "验厂可视化", "desc": "未下单先看厂，视频实拍消除信息差。" },
+      "online": { "title": "全链路在线", "desc": "交易交付四流合一，过程透明可追溯。" },
+      "ai": { "title": "AI 货找人", "desc": "智能匹配把对的货推给对的买家。" },
+      "local": { "title": "本地化运营", "desc": "覆盖欧亚多国的本地团队与服务网络。" },
+      "videoTag": "验厂实拍",
+      "certified": "平台认证",
+      "partners": "合作伙伴（占位）"
+    },
+    "news": { "title": "公告与资讯", "more": "更多资讯", "top": "置顶" },
+    "closing": {
+      "title": "现在就让生意跨越国界",
+      "subtitle": "加入欧亚数贸，连接中国与欧亚、全球市场的真实供需。"
+    }
+  },
+  "globe": {
+    "tooltip": { "merchants": "商户数", "gmv": "月交易额" }
+  },
+  "about": {
+    "hero": {
+      "name": "香港欧亚国际总商会",
+      "tag": "连接中国与欧亚、全球市场的视频驱动型跨境数字贸易平台",
+      "cta": "加入我们"
+    },
+    "mission": {
+      "title": "使命与愿景",
+      "m1Title": "生意无边界",
+      "m1Desc": "用视频与数据打破信息差，让中国制造直达欧亚与全球买家。",
+      "m2Title": "数智贸易",
+      "m2Desc": "AI 智能匹配 + 全链路在线，让跨境交易像本地一样简单可信。",
+      "m3Title": "多国融合",
+      "m3Desc": "覆盖欧亚多国的本地化网络，构建世界地图式的供需协作。"
+    },
+    "history": {
+      "title": "发展历程",
+      "i1": "商会发起，确立连接中国与欧亚的跨境贸易愿景。",
+      "i2": "上线视频驱动的供需展示，跑通「未下单先验厂」体验。",
+      "i3": "推出 AI 智能匹配引擎，支持中俄英自然语言找货。",
+      "i4": "全链路交易交付上线，四流合一服务多国市场。"
+    },
+    "team": {
+      "title": "核心团队",
+      "subtitle": "【占位】团队成员信息等待补充",
+      "role": "【占位】职务"
+    },
+    "qualification": {
+      "title": "资质与认证",
+      "subtitle": "【占位】资质证书与荣誉墙等待补充"
+    },
+    "global": {
+      "title": "全球布局",
+      "desc": "覆盖俄罗斯、中亚、东欧/中欧、高加索、西亚/中东、东南亚等多区域市场。"
+    },
+    "partners": {
+      "title": "合作伙伴",
+      "subtitle": "【占位】合作机构与伙伴 logo 等待补充"
+    },
+    "contact": {
+      "title": "联系我们",
+      "desc": "想了解更多，或加入平台开展跨境业务？",
+      "address": "地址：【占位】香港",
+      "email": "邮箱：【占位】info@example.com",
+      "cta": "加入我们"
+    }
+  },
+  "join": {
+    "title": "入驻平台",
+    "subtitle": "选择你的身份，开启跨境贸易",
+    "seller": {
+      "title": "我是卖家",
+      "sub": "供给端 · 工厂 / 贸易商",
+      "b1": "零门槛出海，无需外贸经验",
+      "b2": "短视频获客，未下单先验厂",
+      "b3": "本地化运营，覆盖欧亚多国",
+      "b4": "一站式交易与交付",
+      "cta": "以卖家身份入驻"
+    },
+    "buyer": {
+      "title": "我是买家",
+      "sub": "需求端 · 采购商",
+      "b1": "AI 帮你找货，货找人",
+      "b2": "验厂可视化，眼见为实",
+      "b3": "一站式交易与交付",
+      "b4": "覆盖多国优质供给",
+      "cta": "以买家身份入驻"
+    },
+    "wizard": {
+      "step1": "账户基础",
+      "step2": "企业信息",
+      "step3": "经营信息",
+      "step4": "完成",
+      "name": "姓名",
+      "email": "邮箱",
+      "company": "企业名称",
+      "country": "国家 / 地区",
+      "industry": "主营行业",
+      "sellerCats": "主营品类",
+      "hasVideo": "已有工厂视频",
+      "buyerCats": "采购品类",
+      "scale": "采购规模",
+      "next": "下一步",
+      "back": "上一步",
+      "submit": "提交申请",
+      "successTitle": "入驻申请已提交（演示）",
+      "successDesc": "欢迎加入欧亚数贸，进入工作台完善你的主页。",
+      "successCta": "进入工作台",
+      "nameRequired": "请填写姓名",
+      "emailRequired": "请填写有效邮箱",
+      "companyRequired": "请填写企业名称",
+      "safeNote": "演示：不收集证件 / 银行卡等敏感信息；密码在登录注册环节、仅前端校验。"
+    }
+  },
+  "auth": {
+    "loginTab": "登录",
+    "registerTab": "注册",
+    "email": "邮箱",
+    "password": "密码",
+    "confirm": "确认密码",
+    "name": "姓名",
+    "company": "企业名称",
+    "role": "角色",
+    "country": "国家 / 地区",
+    "roleBuyer": "买家",
+    "roleSeller": "卖家",
+    "login": "登录",
+    "register": "注册",
+    "agree": "我已阅读并同意",
+    "terms": "《服务条款》与《隐私政策》",
+    "termsPlaceholder": "（条款内容占位）",
+    "thirdParty": "第三方登录",
+    "thirdPartyDisabled": "第三方登录请在正式环境使用",
+    "demoNotice": "演示环境：请勿填写真实密码 / 证件 / 银行卡；正式账号与支付请上线后由本人完成。",
+    "logout": "退出登录",
+    "loginSuccess": "登录成功",
+    "loggingIn": "登录中…",
+    "loginFailed": "邮箱或密码错误",
+    "loginError": "登录失败，请稍后重试",
+    "registering": "注册中…",
+    "registerError": "注册失败，请稍后重试",
+    "demoAccounts": "演示账号（可直接登录体验）：",
+    "registerSuccess": "注册成功（演示）",
+    "emailInvalid": "请输入有效邮箱",
+    "passwordWeak": "密码至少 6 位",
+    "passwordMismatch": "两次密码不一致",
+    "agreeRequired": "请先勾选同意条款",
+    "nameRequired": "请填写姓名",
+    "pwStrength": { "weak": "弱", "medium": "中", "strong": "强" },
+    "brandTag": "连接中国与欧亚、全球市场",
+    "noAccount": "还没有账号？",
+    "hasAccount": "已有账号？",
+    "switchRegister": "去注册",
+    "switchLogin": "去登录"
+  },
+  "trade": {
+    "title": "交易与交付",
+    "subtitle": "询盘到交付，四流合一，全程在线",
+    "overviewTitle": "全链路闭环",
+    "overviewHint": "点击任一步，了解平台在这一步做什么",
+    "selectOrder": "选择订单",
+    "advance": "推进到下一步",
+    "advanceBuyer": "确认并推进",
+    "advanceSeller": "确认发货并推进",
+    "reset": "重置演示",
+    "refresh": "刷新",
+    "completed": "订单已完成",
+    "advanced": "已推进到：{stage}",
+    "resetDone": "演示数据已重置",
+    "progress": "进度",
+    "stage": {
+      "inquiry": "询盘",
+      "quote": "报价",
+      "contract": "合同",
+      "settlement": "结算",
+      "consolidate": "集货验货",
+      "shipping": "运输",
+      "customs": "通关",
+      "insurance": "保险",
+      "completed": "完成"
+    },
+    "stageDesc": {
+      "inquiry": "买家在线发起询盘，平台智能匹配对口供应商。",
+      "quote": "供应商在线报价与议价，价格阶梯透明可追溯。",
+      "contract": "电子合同在线签署，条款留痕、可被多国认可。",
+      "settlement": "跨境结算与履约担保，多币种、放款时效可视。",
+      "consolidate": "集货与第三方验货，未发货先验货，降低风险。",
+      "shipping": "运输分拨与多式联运，全程轨迹在线可查。",
+      "customs": "进出口通关单证一站办理，合规高效。",
+      "insurance": "货运保险在线投保，保障跨境交付安全。",
+      "completed": "货款两清、交付完成，沉淀信用与复购。"
+    },
+    "flow": {
+      "order": "订单流",
+      "funds": "资金流",
+      "logistics": "物流",
+      "contract": "合同流"
+    },
+    "flowStep": {
+      "order": { "placed": "下单", "quoted": "已报价", "confirmed": "已确认", "done": "已完成" },
+      "funds": { "deposit": "定金到账", "escrow": "尾款托管", "balance": "货款结清" },
+      "logistics": { "consolidate": "集货验货", "shipping": "运输在途", "customs": "通关放行" },
+      "contract": { "signed": "合同签署", "insured": "已投保" }
+    },
+    "orderInfo": "订单信息",
+    "buyerCountry": "买家国家",
+    "amount": "金额",
+    "qty": "数量",
+    "created": "创建",
+    "updated": "更新",
+    "docs": { "title": "单据与操作", "contract": "查看合同", "logistics": "物流轨迹", "contact": "联系对方", "demoNote": "演示：单据/物流/联系均为状态可视化，不含敏感信息。" },
+    "empty": { "title": "暂无进行中的订单", "desc": "去市场找货并发起询盘，转为订单后即可在此推进全链路。", "cta": "去供应市场" }
+  },
+  "workspace": {
+    "title": "工作台",
+    "welcome": "你好，{name}",
+    "roleBuyer": "买家",
+    "roleSeller": "卖家",
+    "nav": {
+      "overview": "概览",
+      "inquiries": "我的询盘",
+      "orders": "我的订单",
+      "favorites": "我的收藏",
+      "suppliers": "关注供应商",
+      "demands": "采购需求",
+      "events": "我报名的展会",
+      "videos": "我的视频",
+      "products": "我的商品",
+      "received": "收到的询盘",
+      "shop": "店铺数据",
+      "settings": "设置"
+    },
+    "kpi": {
+      "activeOrders": "进行中订单",
+      "pendingInquiries": "待回复询盘",
+      "favorites": "收藏商品",
+      "follows": "关注供应商",
+      "receivedInquiries": "收到询盘",
+      "myVideos": "我的视频",
+      "myProducts": "我的商品"
+    },
+    "recent": "最近动态",
+    "quick": {
+      "title": "快捷入口",
+      "market": "去市场找货",
+      "match": "智能匹配",
+      "upload": "上传工厂视频",
+      "publish": "发布商品"
+    },
+    "inquiry": {
+      "reply": "回复 / 报价",
+      "convert": "转为订单",
+      "viewOrder": "查看订单",
+      "status": { "pending": "待回复", "replied": "已回复", "converted": "已转订单", "closed": "已关闭" },
+      "replied": "已回复（演示）",
+      "converted": "已转为订单"
+    },
+    "order": { "view": "查看 / 推进", "stageLabel": "当前阶段" },
+    "upload": { "video": "上传视频（演示）", "product": "发布商品（演示）", "done": "已提交（演示）" },
+    "follow": { "unfollow": "取消关注", "unfollowed": "已取消关注" },
+    "shop": { "plays": "播放量趋势", "conversion": "询盘转化", "orders": "订单趋势" },
+    "settings": {
+      "profile": "资料",
+      "name": "名称",
+      "company": "公司",
+      "country": "所在国家",
+      "language": "语言",
+      "theme": "主题",
+      "notifyPrefs": "通知偏好",
+      "notifyAnnounce": "公告与政策",
+      "notifyTrade": "交易与询盘",
+      "notifyEvents": "展会活动",
+      "save": "保存",
+      "saved": "设置已保存（演示）",
+      "safeNote": "演示：不收集证件 / 银行卡；账号、密码与支付由本人完成。"
+    },
+    "empty": {
+      "inquiries": "还没有询盘，去发现或市场发起第一条询盘。",
+      "orders": "还没有订单，把询盘转为订单即可开始全链路。",
+      "favorites": "还没有收藏，去市场挑选心仪好货。",
+      "suppliers": "还没有关注的供应商，去供应商主页关注。",
+      "demands": "还没有采购需求，去智能匹配发布。",
+      "events": "还没有报名展会，去展会会议看看。",
+      "videos": "还没有视频，上传你的工厂实拍。",
+      "products": "还没有商品，发布你的第一个商品。",
+      "received": "还没有收到询盘，完善商品与视频吸引买家。",
+      "goDiscover": "去发现",
+      "goMarket": "去市场",
+      "goMatch": "去匹配",
+      "goEvents": "去展会",
+      "goSupplier": "去逛供应商"
+    }
+  },
+  "events": {
+    "title": "全球展会与贸易会议",
+    "subtitle": "在你的目标市场，发现下一个商机现场",
+    "filter": {
+      "country": "国家 / 城市",
+      "time": "时间",
+      "industry": "行业",
+      "status": "状态",
+      "myRegion": "仅看我所在地区",
+      "reset": "重置"
+    },
+    "time": { "all": "全部时间", "upcoming": "即将开始", "thisMonth": "本月" },
+    "status": { "报名中": "报名中", "即将开始": "即将开始", "已结束": "已结束" },
+    "view": { "list": "列表", "map": "地图" },
+    "row": { "detail": "查看详情", "local": "在地" },
+    "resultCount": "{n} 场展会",
+    "banner": "为你推荐：你所在的 {region} 近期展会",
+    "needRegion": "登录或在右上角选择地区后，可只看你所在地区的展会。",
+    "setRegion": "去设置地区",
+    "empty": { "title": "暂无符合条件的展会", "desc": "试试减少筛选条件。" }
+  },
+  "event": {
+    "register": "立即报名",
+    "cta": { "attend": "报名参会", "exhibit": "报名参展" },
+    "intro": "展会简介",
+    "organizer": "主办 / 承办",
+    "agenda": "日程安排",
+    "scope": "参展范围 / 行业",
+    "past": "往届回顾",
+    "pastPlaceholder": "往届精彩回顾整理中，敬请期待。",
+    "venue": "场馆地址",
+    "keyInfo": "关键信息",
+    "time": "时间",
+    "location": "地点",
+    "scale": "规模",
+    "website": "官网",
+    "websitePlaceholder": "【占位】官网",
+    "related": "相关展会",
+    "share": "分享",
+    "shareCopied": "链接已复制（演示）",
+    "addSchedule": "加入日程",
+    "added": "已加入日程",
+    "form": {
+      "title": "展会报名（演示）",
+      "name": "姓名",
+      "company": "公司",
+      "email": "邮箱",
+      "role": "参会角色",
+      "roleBuyer": "采购 / 参观",
+      "roleSeller": "参展 / 招商",
+      "submit": "提交报名",
+      "cancel": "取消",
+      "success": "报名信息已登记（演示）",
+      "nameRequired": "请填写姓名",
+      "safeNote": "演示表单，不收集证件 / 银行卡等敏感信息。"
+    }
+  },
+  "dash": {
+    "title": "香港欧亚国际总商会 · 全球贸易数据中心",
+    "kpi": {
+      "realtime": "今日实时撮合额",
+      "monthly": "本月累计交易额",
+      "completion": "计划完成率",
+      "countries": "覆盖国家数"
+    },
+    "left": {
+      "topCountries": "商户数 TOP 国家",
+      "industry": "行业分布",
+      "regionCoverage": "区域覆盖"
+    },
+    "right": {
+      "trend": "交易额趋势（近 12 月）",
+      "radar": "大区销售完成",
+      "liveDeals": "实时撮合"
+    },
+    "tooltip": { "merchants": "商户数", "gmv": "月交易额" },
+    "deal": { "closed": "成交" },
+    "radar": { "gmv": "交易额", "completion": "完成率", "target": "目标" },
+    "trendUnit": "亿元",
+    "unitMerchants": "家"
+  },
+  "market": {
+    "searchPlaceholder": "搜产品 / 供应商，或用一句话描述需求…",
+    "smartMatch": "智能匹配",
+    "resultCount": "{n} 个商品",
+    "filters": {
+      "title": "筛选",
+      "country": "国家 / 地区",
+      "industry": "行业品类",
+      "verified": "仅看认证供应商",
+      "hasVideo": "有验厂视频",
+      "moq": "起订量 MOQ",
+      "moqAny": "不限",
+      "moqUnder": "≤ {n}",
+      "reset": "重置",
+      "open": "筛选",
+      "apply": "查看结果"
+    },
+    "sort": {
+      "label": "排序",
+      "recommend": "推荐",
+      "priceAsc": "价格从低到高",
+      "moqAsc": "起订量从低到高"
+    },
+    "empty": {
+      "title": "没有匹配的商品",
+      "desc": "试试减少筛选条件，或用智能匹配描述你的需求。"
+    }
+  },
+  "product": {
+    "priceTier": "价格阶梯",
+    "tierQty": "≥ {n}",
+    "moq": "起订量",
+    "specs": "规格参数",
+    "shipFrom": "发货地",
+    "certified": "平台认证",
+    "inquiry": "发询盘",
+    "favorite": "收藏",
+    "favorited": "已收藏",
+    "similar": "相似推荐",
+    "supplierPage": "进入供应商主页",
+    "relatedVideo": "关联验厂视频",
+    "gallery": "商品媒体",
+    "notFound": "商品不存在"
+  },
+  "supplier": {
+    "overview": "企业概览",
+    "rating": "信用评分",
+    "since": "成立年份",
+    "yearsExporting": "出口经验",
+    "yearsUnit": "{n} 年",
+    "mainCategories": "主营品类",
+    "factoryVideos": "验厂视频",
+    "products": "在售商品",
+    "contact": "联系供应商",
+    "follow": "关注",
+    "following": "已关注",
+    "followed": "已关注（演示）",
+    "unfollowed": "已取消关注",
+    "inquiry": "发询盘",
+    "verified": "平台认证供应商",
+    "country": "所在地",
+    "notFound": "供应商不存在"
+  },
+  "match": {
+    "title": "智能匹配",
+    "subtitle": "用一句话描述需求，AI 帮你「货找人」",
+    "placeholder": "例如：我要找哈萨克斯坦能进口的防水建材，月采购 2 个货柜",
+    "examplesTitle": "试试这些需求",
+    "examples": {
+      "e1": "哈萨克斯坦能进口的防水建材，月采购 2 个货柜",
+      "e2": "俄罗斯客户要 5000 套太阳能路灯",
+      "e3": "找越南的日用塑料制品，试单 500 件",
+      "e4": "出口认证的针织面料，长期采购"
+    },
+    "start": "开始匹配",
+    "analyzing": "正在理解需求…",
+    "identified": "已识别",
+    "parsed": {
+      "industry": "行业",
+      "country": "国家",
+      "quantity": "数量",
+      "keyword": "关键词"
+    },
+    "score": "匹配度",
+    "reasonsTitle": "推荐理由",
+    "reasons": {
+      "industry": "主营 {industry}",
+      "country": "可发 {country}",
+      "verified": "平台认证供应商",
+      "video": "有验厂视频",
+      "keyword": "命中：{kw}",
+      "rating": "信用 {rating} 分"
+    },
+    "resultsTitle": "为你找到 {n} 家高匹配供应商",
+    "fallbackTitle": "未精确识别需求，先为你推荐高信用供应商",
+    "viewSupplier": "进主页",
+    "viewVideos": "看视频",
+    "inquiry": "发询盘",
+    "rfqToggle": "更习惯填表？结构化发布采购需求",
+    "rfq": {
+      "industry": "行业品类",
+      "country": "目标国家",
+      "qty": "采购数量",
+      "specs": "规格 / 要求",
+      "targetPrice": "期望单价（可选）",
+      "deadline": "截止日期（可选）",
+      "submit": "发布需求",
+      "success": "采购需求已发布（演示）",
+      "safeNote": "演示表单，不收集银行卡 / 证件等敏感信息。"
+    },
+    "supply": {
+      "title": "匹配你的买家需求",
+      "subtitle": "卖家视角：以下买家正在找你这类货",
+      "budget": "预算",
+      "qty": "数量",
+      "respond": "响应 / 联系买家",
+      "success": "已发送响应（演示）"
+    }
+  },
+  "discover": {
+    "tab": {
+      "recommend": "推荐",
+      "factory": "工厂实景",
+      "line": "产线",
+      "test": "产品测试",
+      "live": "直播中"
+    },
+    "actions": {
+      "like": "点赞",
+      "favorite": "收藏",
+      "share": "分享",
+      "inquiry": "发询盘",
+      "supplier": "供应商主页",
+      "product": "关联商品",
+      "contact": "联系供应商"
+    },
+    "empty": "该分类暂无内容",
+    "share": { "copied": "链接已复制（演示）" },
+    "live": { "badge": "直播", "viewers": "{n} 人在线" },
+    "inquiry": {
+      "title": "发询盘",
+      "forSupplier": "供应商",
+      "product": "关联商品",
+      "qty": "采购数量",
+      "qtyPlaceholder": "如：5000",
+      "price": "目标单价（可选）",
+      "pricePlaceholder": "如：$2.5 / 件",
+      "country": "收货国家",
+      "message": "留言",
+      "messagePlaceholder": "补充采购需求、规格、交期等…",
+      "submit": "发送询盘",
+      "cancel": "取消",
+      "qtyRequired": "请填写采购数量",
+      "loginRequired": "请先登录后再发询盘",
+      "success": "询盘已发送（演示）",
+      "safeNote": "演示表单，不收集银行卡 / 证件等敏感信息。"
+    },
+    "supplyHint": {
+      "cta": "联系供应商",
+      "note": "卖家视角：浏览同行内容，了解平台展示玩法。",
+      "success": "已发送联系请求（演示）"
+    },
+    "uploadCta": "上传我的工厂视频"
+  },
+  "footer": {
+    "tagline": "连接中国与欧亚、全球市场的视频驱动型跨境数字贸易平台。",
+    "colPlatform": "平台",
+    "colResources": "资源",
+    "colAbout": "关于 & 联系",
+    "platform": {
+      "discover": "发现",
+      "market": "供应市场",
+      "match": "智能匹配",
+      "trade": "交易交付",
+      "workspace": "工作台"
+    },
+    "resources": {
+      "events": "展会会议",
+      "news": "资讯公告",
+      "help": "帮助中心"
+    },
+    "about": {
+      "about": "关于我们",
+      "contact": "联系我们",
+      "join": "加入我们"
+    },
+    "contactAddr": "地址：【占位】香港",
+    "contactEmail": "邮箱：待补充",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copyright": "© 2026 香港欧亚国际总商会",
+    "icp": "【占位】备案号"
+  }
+}

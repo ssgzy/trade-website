@@ -1,0 +1,8 @@
+[
+  {"id":"n1","cat":"公告","title":"平台 V2.0 智能匹配引擎升级公告","time":"2026-05-20","unread":true,"link":"/news/a8"},
+  {"id":"n2","cat":"展会","title":"哈萨克斯坦专场招商会报名开启","time":"2026-05-18","unread":true,"link":"/events/e1"},
+  {"id":"n3","cat":"交易","title":"你有 1 条新询盘待回复","time":"2026-05-17","unread":false,"link":"/workspace"},
+  {"id":"n4","cat":"审核","title":"企业资质审核已通过","time":"2026-05-15","unread":false,"link":"/workspace"},
+  {"id":"n5","cat":"活动","title":"「丝路云选」线上选品周即将开启","time":"2026-05-12","unread":true,"link":"/news/a7"},
+  {"id":"n6","cat":"政策","title":"哈萨克斯坦更新进口商品认证目录","time":"2026-05-08","unread":false,"link":"/news/a5"}
+]

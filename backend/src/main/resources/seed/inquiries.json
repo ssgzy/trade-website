@@ -1,0 +1,7 @@
+[
+  {"id":"i1","productId":"p2","supplierId":"s2","buyerCountry":"KZ","qty":"500 套","targetPrice":"$60 / 套","message":"需要 IP66 防水路灯，含安装件，月度滚动采购。","status":"pending"},
+  {"id":"i2","productId":"p4","supplierId":"s4","buyerCountry":"KZ","qty":"10,000 米","message":"全棉针织面料，多色现货，看样。","status":"replied"},
+  {"id":"i3","productId":"p1","supplierId":"s1","buyerCountry":"RU","qty":"50,000 件","targetPrice":"¥3.2 / 件","message":"注塑结构件，可定制开模。","status":"pending"},
+  {"id":"i4","productId":"p7","supplierId":"s1","buyerCountry":"AE","qty":"20,000 个","message":"食品级保鲜容器，需 FDA 认证。","status":"pending"},
+  {"id":"i5","productId":"p17","supplierId":"s1","buyerCountry":"UZ","qty":"12,000 米","message":"PVC 给水管材，DN50-DN110。","status":"replied"}
+]

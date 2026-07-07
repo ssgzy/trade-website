@@ -1,0 +1,12 @@
+[
+  {"id":"s1","name":"宁波恒丰塑胶制品","country":"CN","verified":true,"industries":["塑料制品"],"banner":"","rating":4.7,"since":2009,"yearsExporting":12,"mainCategories":["注塑件","塑料制品","模具"]},
+  {"id":"s2","name":"深圳光合照明","country":"CN","verified":true,"industries":["照明"],"banner":"","rating":4.8,"since":2012,"yearsExporting":10,"mainCategories":["LED路灯","太阳能照明","工矿灯"]},
+  {"id":"s3","name":"中亚建材直采中心","country":"KZ","verified":true,"industries":["建材"],"banner":"","rating":4.5,"since":2015,"yearsExporting":7,"mainCategories":["石膏板","防水材料"]},
+  {"id":"s4","name":"江苏华纺织造","country":"CN","verified":true,"industries":["纺织"],"banner":"","rating":4.6,"since":2007,"yearsExporting":14,"mainCategories":["针织面料","功能面料"]},
+  {"id":"s5","name":"浙江中力机电","country":"CN","verified":false,"industries":["机电"],"banner":"","rating":4.2,"since":2015,"yearsExporting":6,"mainCategories":["五金工具","电动工具","紧固件"]},
+  {"id":"s6","name":"Euro-Asia 迪拜海外仓","country":"AE","verified":true,"industries":["物流"],"banner":"","rating":4.9,"since":2016,"yearsExporting":8,"mainCategories":["海外仓","一件代发"]},
+  {"id":"s7","name":"圣彼得堡建材贸易","country":"RU","verified":true,"industries":["建材"],"banner":"","rating":4.4,"since":2011,"yearsExporting":9,"mainCategories":["瓷砖","保温材料"]},
+  {"id":"s8","name":"伊斯坦布尔机械","country":"TR","verified":true,"industries":["机电"],"banner":"","rating":4.3,"since":2010,"yearsExporting":11,"mainCategories":["泵阀","工业设备"]},
+  {"id":"s9","name":"胡志明轻工制造","country":"VN","verified":false,"industries":["轻工"],"banner":"","rating":4.4,"since":2014,"yearsExporting":7,"mainCategories":["日用塑料","家居用品"]},
+  {"id":"s10","name":"华东建材集团","country":"CN","verified":true,"industries":["建材"],"banner":"","rating":4.6,"since":2005,"yearsExporting":15,"mainCategories":["防水卷材","保温板","管材"]}
+]

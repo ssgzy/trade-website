@@ -1,0 +1,7 @@
+[
+  {"id":"d1","country":"KZ","industry":"建材","qty":"2 货柜/月","budget":"≈¥80万","note":"防水卷材，需出口认证"},
+  {"id":"d2","country":"RU","industry":"照明","qty":"5000 套","budget":"≈¥120万","note":"太阳能路灯，含安装件"},
+  {"id":"d3","country":"UZ","industry":"纺织","qty":"长期","budget":"面议","note":"针织面料，月度滚动采购"},
+  {"id":"d4","country":"AE","industry":"机电","qty":"1 货柜","budget":"≈¥45万","note":"小型五金工具组套"},
+  {"id":"d5","country":"VN","industry":"轻工","qty":"试单 500 件","budget":"≈¥6万","note":"日用塑料制品，看样"}
+]

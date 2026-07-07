@@ -1,0 +1,695 @@
+{
+  "brand": {
+    "full": "HK Euro-Asia Association · Trade Platform",
+    "short": "Euro-Asia"
+  },
+  "nav": {
+    "discover": "Discover",
+    "market": "Market",
+    "match": "Match",
+    "events": "Events",
+    "dashboard": "Dashboard",
+    "news": "News",
+    "about": "About"
+  },
+  "role": {
+    "demand": "I'm a buyer",
+    "supply": "I'm a seller"
+  },
+  "pages": {
+    "home": "Home",
+    "trade": "Trade & Delivery",
+    "join": "Onboarding",
+    "auth": "Sign in / Sign up",
+    "workspace": "Workspace",
+    "supplier": "Supplier",
+    "marketItem": "Product detail",
+    "eventItem": "Event detail",
+    "newsItem": "News detail"
+  },
+  "common": {
+    "login": "Sign in",
+    "loginGateTitle": "Please sign in",
+    "loginGateDesc": "This page needs sign-in to show your inquiries, orders and more.",
+    "goLogin": "Sign in",
+    "allRegions": "All regions",
+    "viewAll": "View all",
+    "building": "Coming soon",
+    "backHome": "Back to home",
+    "notFoundTitle": "Page not found",
+    "notFoundDesc": "This page doesn't exist or was taken down. Try these entries:",
+    "search": "Search",
+    "notifications": "Notifications",
+    "language": "Language",
+    "region": "Region",
+    "menu": "Menu",
+    "theme": "Theme",
+    "themeDark": "Dark",
+    "themeLight": "Light"
+  },
+  "regions": {
+    "core": "Core hub",
+    "centralAsia": "Central Asia",
+    "europe": "Eastern / Central Europe",
+    "caucasus": "Caucasus",
+    "westAsia": "West Asia / Middle East",
+    "seAsia": "Southeast Asia",
+    "other": "Others",
+    "eastAsia": "Supply side"
+  },
+  "notifCat": {
+    "公告": "Announcement",
+    "政策": "Policy",
+    "资讯": "Industry",
+    "交易": "Trade",
+    "展会": "Events",
+    "审核": "Review",
+    "活动": "Activity"
+  },
+  "notif": {
+    "title": "Notifications",
+    "markAllRead": "Mark all read",
+    "viewAll": "View all",
+    "empty": "No notifications",
+    "loginHint": "Sign in to see your notifications"
+  },
+  "news": {
+    "title": "Announcements & News",
+    "subtitle": "Platform updates, policy and industry insights",
+    "tab": {
+      "all": "All",
+      "公告": "Announcements",
+      "政策": "Policy",
+      "资讯": "Industry",
+      "活动": "Activity"
+    },
+    "row": { "top": "Pinned", "readMore": "Read more" },
+    "aside": { "hot": "Hot / latest", "upcomingEvents": "Upcoming events" },
+    "resultCount": "{n} articles",
+    "empty": { "title": "Nothing here yet", "desc": "Try another category." }
+  },
+  "article": {
+    "share": "Share",
+    "shareCopied": "Link copied (demo)",
+    "related": "Related articles",
+    "back": "Back to news",
+    "source": "Source: platform editorial (placeholder)"
+  },
+  "home": {
+    "hero": {
+      "badge": "Cross-border B2B · Digital Trade",
+      "title": "Business without borders · connecting global supply & demand",
+      "subtitle": "A video-driven B2B cross-border trade platform · showcase → match → trade → deliver, all online",
+      "trust": "Covering {countries} countries · {merchants} merchants",
+      "cta": {
+        "demand": { "primary": "Start sourcing", "secondary": "Post a request" },
+        "supply": { "primary": "Join for free", "secondary": "Upload factory video" }
+      }
+    },
+    "countryStrip": { "title": "Connected to 30 countries · expanding Belt & Road markets" },
+    "cap": {
+      "title": "Four core capabilities, reinventing cross-border trade",
+      "subtitle": "From seeing the factory to settling payment — a full online loop",
+      "more": "Learn more",
+      "video": { "title": "Short-video showcase", "desc": "Factories, lines, products, audits — immersive vertical video, seeing is believing." },
+      "match": { "title": "AI supply-demand match", "desc": "Describe your need in plain words; goods find the right buyer automatically." },
+      "trade": { "title": "One-stop trading", "desc": "Inquiry, quote, contract, settlement — done online, fully traceable." },
+      "deliver": { "title": "Smart end-to-end delivery", "desc": "Consolidation, shipping, customs, insurance — unified and trackable." }
+    },
+    "video": { "title": "Real factories · seeing is believing", "enter": "Open Discover" },
+    "stats": {
+      "title": "Platform at a glance",
+      "countries": "Countries",
+      "merchants": "Merchants",
+      "products": "Products online",
+      "gmv": "Matched volume"
+    },
+    "events": { "title": "Upcoming events & matchmaking", "viewAll": "View all events" },
+    "trust": {
+      "title": "Why choose us",
+      "subtitle": "Trust built into every step",
+      "factory": { "title": "Visual factory audit", "desc": "See the factory before you order — video kills information gaps." },
+      "online": { "title": "Fully online loop", "desc": "Trade and delivery unified, transparent and traceable." },
+      "ai": { "title": "AI finds the goods", "desc": "The right goods pushed to the right buyer." },
+      "local": { "title": "Local operations", "desc": "Local teams and service network across Eurasia." },
+      "videoTag": "Factory audit",
+      "certified": "Platform verified",
+      "partners": "Partners (placeholder)"
+    },
+    "news": { "title": "Announcements & news", "more": "More news", "top": "Pinned" },
+    "closing": {
+      "title": "Let your business cross borders now",
+      "subtitle": "Join the platform and connect real supply & demand across China, Eurasia and the world."
+    }
+  },
+  "globe": {
+    "tooltip": { "merchants": "Merchants", "gmv": "GMV/mo" }
+  },
+  "about": {
+    "hero": {
+      "name": "HK Euro-Asia International Association",
+      "tag": "A video-driven B2B cross-border trade platform connecting China with Eurasia and global markets",
+      "cta": "Join us"
+    },
+    "mission": {
+      "title": "Mission & Vision",
+      "m1Title": "Business without borders",
+      "m1Desc": "Video and data close the information gap — China manufacturing reaches Eurasian and global buyers directly.",
+      "m2Title": "Digital-smart trade",
+      "m2Desc": "AI matching plus an end-to-end online loop make cross-border trade as simple and trusted as local.",
+      "m3Title": "Multi-country fusion",
+      "m3Desc": "A localized network across Eurasia — supply-and-demand collaboration on a world-map scale."
+    },
+    "history": {
+      "title": "Milestones",
+      "i1": "Association founded, setting the China–Eurasia cross-border trade vision.",
+      "i2": "Launched video-driven showcase; the 'audit before ordering' experience.",
+      "i3": "Released the AI matching engine with CN/RU/EN natural-language sourcing.",
+      "i4": "End-to-end trade & delivery online, four flows unified across markets."
+    },
+    "team": {
+      "title": "Core team",
+      "subtitle": "[placeholder] Team member details to be added",
+      "role": "[placeholder] Title"
+    },
+    "qualification": {
+      "title": "Credentials",
+      "subtitle": "[placeholder] Certificates and honors to be added"
+    },
+    "global": {
+      "title": "Global footprint",
+      "desc": "Russia, Central Asia, Eastern/Central Europe, the Caucasus, West Asia/Middle East, and Southeast Asia."
+    },
+    "partners": {
+      "title": "Partners",
+      "subtitle": "[placeholder] Partner logos to be added"
+    },
+    "contact": {
+      "title": "Contact us",
+      "desc": "Want to learn more, or join the platform for cross-border business?",
+      "address": "Address: [placeholder] Hong Kong",
+      "email": "Email: [placeholder] info@example.com",
+      "cta": "Join us"
+    }
+  },
+  "join": {
+    "title": "Join the platform",
+    "subtitle": "Pick your role and start trading cross-border",
+    "seller": {
+      "title": "I'm a seller",
+      "sub": "Supply side · factory / trader",
+      "b1": "Go global with zero barrier, no trade experience needed",
+      "b2": "Win buyers with video; audit before ordering",
+      "b3": "Localized operations across Eurasia",
+      "b4": "One-stop trade and delivery",
+      "cta": "Join as a seller"
+    },
+    "buyer": {
+      "title": "I'm a buyer",
+      "sub": "Demand side · sourcing",
+      "b1": "AI finds goods — goods find you",
+      "b2": "Visual factory audit, seeing is believing",
+      "b3": "One-stop trade and delivery",
+      "b4": "Quality supply across many countries",
+      "cta": "Join as a buyer"
+    },
+    "wizard": {
+      "step1": "Account",
+      "step2": "Company",
+      "step3": "Business",
+      "step4": "Done",
+      "name": "Name",
+      "email": "Email",
+      "company": "Company",
+      "country": "Country / region",
+      "industry": "Main industry",
+      "sellerCats": "Main categories",
+      "hasVideo": "Has factory video",
+      "buyerCats": "Sourcing categories",
+      "scale": "Sourcing scale",
+      "next": "Next",
+      "back": "Back",
+      "submit": "Submit application",
+      "successTitle": "Application submitted (demo)",
+      "successDesc": "Welcome aboard — open your workspace to complete your profile.",
+      "successCta": "Open workspace",
+      "nameRequired": "Please enter your name",
+      "emailRequired": "Please enter a valid email",
+      "companyRequired": "Please enter a company name",
+      "safeNote": "Demo: no IDs / bank cards collected; passwords are handled at sign-in, front-end validation only."
+    }
+  },
+  "auth": {
+    "loginTab": "Sign in",
+    "registerTab": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "confirm": "Confirm password",
+    "name": "Name",
+    "company": "Company",
+    "role": "Role",
+    "country": "Country / region",
+    "roleBuyer": "Buyer",
+    "roleSeller": "Seller",
+    "login": "Sign in",
+    "register": "Sign up",
+    "agree": "I have read and agree to the",
+    "terms": "Terms of Service & Privacy Policy",
+    "termsPlaceholder": "(terms content placeholder)",
+    "thirdParty": "Third-party sign-in",
+    "thirdPartyDisabled": "Available in production only",
+    "demoNotice": "Demo: do not enter real passwords / IDs / bank cards; real accounts and payment are done by you after launch.",
+    "logout": "Sign out",
+    "loginSuccess": "Signed in",
+    "loggingIn": "Signing in…",
+    "loginFailed": "Wrong email or password",
+    "loginError": "Sign-in failed, please retry later",
+    "registering": "Signing up…",
+    "registerError": "Sign-up failed, please retry later",
+    "demoAccounts": "Demo accounts (sign in directly):",
+    "registerSuccess": "Signed up (demo)",
+    "emailInvalid": "Enter a valid email",
+    "passwordWeak": "Password must be at least 6 characters",
+    "passwordMismatch": "Passwords do not match",
+    "agreeRequired": "Please agree to the terms first",
+    "nameRequired": "Please enter your name",
+    "pwStrength": { "weak": "Weak", "medium": "Medium", "strong": "Strong" },
+    "brandTag": "Connecting China with Eurasia and the world",
+    "noAccount": "No account yet?",
+    "hasAccount": "Already have an account?",
+    "switchRegister": "Sign up",
+    "switchLogin": "Sign in"
+  },
+  "trade": {
+    "title": "Trade & Delivery",
+    "subtitle": "From inquiry to delivery — four flows, all online",
+    "overviewTitle": "End-to-end loop",
+    "overviewHint": "Click a step to see what the platform does there",
+    "selectOrder": "Select order",
+    "advance": "Advance to next step",
+    "advanceBuyer": "Confirm & advance",
+    "advanceSeller": "Ship & advance",
+    "reset": "Reset demo",
+    "refresh": "Refresh",
+    "completed": "Order completed",
+    "advanced": "Advanced to: {stage}",
+    "resetDone": "Demo data reset",
+    "progress": "Progress",
+    "stage": {
+      "inquiry": "Inquiry",
+      "quote": "Quote",
+      "contract": "Contract",
+      "settlement": "Settlement",
+      "consolidate": "Consolidate",
+      "shipping": "Shipping",
+      "customs": "Customs",
+      "insurance": "Insurance",
+      "completed": "Completed"
+    },
+    "stageDesc": {
+      "inquiry": "Buyer sends an inquiry online; the platform matches the right supplier.",
+      "quote": "Supplier quotes and negotiates online with transparent price tiers.",
+      "contract": "E-contract is signed online; terms recorded and widely recognized.",
+      "settlement": "Cross-border settlement and escrow, multi-currency, visible timing.",
+      "consolidate": "Consolidation and third-party audit before shipping cut risk.",
+      "shipping": "Shipping and multimodal transport with online tracking.",
+      "customs": "Import/export customs handled in one stop, compliant and fast.",
+      "insurance": "Cargo insurance online to secure cross-border delivery.",
+      "completed": "Delivery done and paid — building trust and repeat orders."
+    },
+    "flow": {
+      "order": "Order",
+      "funds": "Funds",
+      "logistics": "Logistics",
+      "contract": "Contract"
+    },
+    "flowStep": {
+      "order": { "placed": "Placed", "quoted": "Quoted", "confirmed": "Confirmed", "done": "Completed" },
+      "funds": { "deposit": "Deposit in", "escrow": "Escrow", "balance": "Settled" },
+      "logistics": { "consolidate": "Consolidated", "shipping": "In transit", "customs": "Cleared" },
+      "contract": { "signed": "Signed", "insured": "Insured" }
+    },
+    "orderInfo": "Order info",
+    "buyerCountry": "Buyer country",
+    "amount": "Amount",
+    "qty": "Quantity",
+    "created": "Created",
+    "updated": "Updated",
+    "docs": { "title": "Documents & actions", "contract": "View contract", "logistics": "Tracking", "contact": "Contact", "demoNote": "Demo: documents/logistics/contact are visualization only, no sensitive data." },
+    "empty": { "title": "No active orders", "desc": "Find goods and send an inquiry — once converted to an order, the full loop appears here.", "cta": "Go to market" }
+  },
+  "workspace": {
+    "title": "Workspace",
+    "welcome": "Hi, {name}",
+    "roleBuyer": "Buyer",
+    "roleSeller": "Seller",
+    "nav": {
+      "overview": "Overview",
+      "inquiries": "My inquiries",
+      "orders": "My orders",
+      "favorites": "Favorites",
+      "suppliers": "Following",
+      "demands": "RFQs",
+      "events": "My events",
+      "videos": "My videos",
+      "products": "My products",
+      "received": "Inbound inquiries",
+      "shop": "Shop data",
+      "settings": "Settings"
+    },
+    "kpi": {
+      "activeOrders": "Active orders",
+      "pendingInquiries": "Pending inquiries",
+      "favorites": "Favorites",
+      "follows": "Following",
+      "receivedInquiries": "Inbound inquiries",
+      "myVideos": "My videos",
+      "myProducts": "My products"
+    },
+    "recent": "Recent activity",
+    "quick": {
+      "title": "Quick access",
+      "market": "Browse market",
+      "match": "Smart match",
+      "upload": "Upload factory video",
+      "publish": "Publish product"
+    },
+    "inquiry": {
+      "reply": "Reply / quote",
+      "convert": "Convert to order",
+      "viewOrder": "View order",
+      "status": { "pending": "Pending", "replied": "Replied", "converted": "Converted", "closed": "Closed" },
+      "replied": "Replied (demo)",
+      "converted": "Converted to order"
+    },
+    "order": { "view": "Open", "stageLabel": "Current stage" },
+    "upload": { "video": "Upload video (demo)", "product": "Publish product (demo)", "done": "Submitted (demo)" },
+    "follow": { "unfollow": "Unfollow", "unfollowed": "Unfollowed" },
+    "shop": { "plays": "Plays trend", "conversion": "Inquiry conversion", "orders": "Orders trend" },
+    "settings": {
+      "profile": "Profile",
+      "name": "Name",
+      "company": "Company",
+      "country": "Country",
+      "language": "Language",
+      "theme": "Theme",
+      "notifyPrefs": "Notifications",
+      "notifyAnnounce": "Announcements & policy",
+      "notifyTrade": "Trade & inquiries",
+      "notifyEvents": "Events",
+      "save": "Save",
+      "saved": "Settings saved (demo)",
+      "safeNote": "Demo: no IDs / bank cards collected; account, password and payment are done by you."
+    },
+    "empty": {
+      "inquiries": "No inquiries yet — send your first from Discover or Market.",
+      "orders": "No orders yet — convert an inquiry to start the full loop.",
+      "favorites": "No favorites yet — pick goods in the market.",
+      "suppliers": "Not following anyone — follow on a supplier page.",
+      "demands": "No RFQs yet — post one via Smart match.",
+      "events": "No event registrations — check out Events.",
+      "videos": "No videos yet — upload your factory footage.",
+      "products": "No products yet — publish your first product.",
+      "received": "No inbound inquiries — add products and videos to attract buyers.",
+      "goDiscover": "Go to Discover",
+      "goMarket": "Go to Market",
+      "goMatch": "Go to Match",
+      "goEvents": "Go to Events",
+      "goSupplier": "Browse suppliers"
+    }
+  },
+  "events": {
+    "title": "Global Trade Fairs & Conferences",
+    "subtitle": "Find your next opportunity on the ground in your target markets",
+    "filter": {
+      "country": "Country / city",
+      "time": "Time",
+      "industry": "Industry",
+      "status": "Status",
+      "myRegion": "My region only",
+      "reset": "Reset"
+    },
+    "time": { "all": "Any time", "upcoming": "Upcoming", "thisMonth": "This month" },
+    "status": { "报名中": "Open", "即将开始": "Soon", "已结束": "Ended" },
+    "view": { "list": "List", "map": "Map" },
+    "row": { "detail": "View details", "local": "Local" },
+    "resultCount": "{n} events",
+    "banner": "Recommended: events in your region — {region}",
+    "needRegion": "Sign in or pick a region (top right) to see events in your region.",
+    "setRegion": "Set region",
+    "empty": { "title": "No matching events", "desc": "Try removing some filters." }
+  },
+  "event": {
+    "register": "Register now",
+    "cta": { "attend": "Register to attend", "exhibit": "Register to exhibit" },
+    "intro": "About",
+    "organizer": "Organizer",
+    "agenda": "Agenda",
+    "scope": "Scope / industries",
+    "past": "Past editions",
+    "pastPlaceholder": "Highlights from past editions are coming soon.",
+    "venue": "Venue address",
+    "keyInfo": "Key info",
+    "time": "Dates",
+    "location": "Location",
+    "scale": "Scale",
+    "website": "Website",
+    "websitePlaceholder": "[placeholder] Website",
+    "related": "Related events",
+    "share": "Share",
+    "shareCopied": "Link copied (demo)",
+    "addSchedule": "Add to schedule",
+    "added": "In schedule",
+    "form": {
+      "title": "Event registration (demo)",
+      "name": "Name",
+      "company": "Company",
+      "email": "Email",
+      "role": "Role",
+      "roleBuyer": "Sourcing / visiting",
+      "roleSeller": "Exhibiting",
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "success": "Registration received (demo)",
+      "nameRequired": "Please enter your name",
+      "safeNote": "Demo form — no IDs / bank cards or sensitive data collected."
+    }
+  },
+  "dash": {
+    "title": "HK Euro-Asia Association · Global Trade Data Center",
+    "kpi": {
+      "realtime": "Today's live deals",
+      "monthly": "This month's volume",
+      "completion": "Plan completion",
+      "countries": "Countries covered"
+    },
+    "left": {
+      "topCountries": "Top countries by merchants",
+      "industry": "Industry mix",
+      "regionCoverage": "Region coverage"
+    },
+    "right": {
+      "trend": "GMV trend (12 mo.)",
+      "radar": "Sales by region",
+      "liveDeals": "Live deals"
+    },
+    "tooltip": { "merchants": "Merchants", "gmv": "GMV/mo" },
+    "deal": { "closed": "closed" },
+    "radar": { "gmv": "GMV", "completion": "Completion", "target": "Target" },
+    "trendUnit": "× ¥100M",
+    "unitMerchants": ""
+  },
+  "market": {
+    "searchPlaceholder": "Search products / suppliers, or describe your need…",
+    "smartMatch": "Smart match",
+    "resultCount": "{n} products",
+    "filters": {
+      "title": "Filters",
+      "country": "Country / region",
+      "industry": "Industry",
+      "verified": "Verified suppliers only",
+      "hasVideo": "Has factory video",
+      "moq": "Min. order (MOQ)",
+      "moqAny": "Any",
+      "moqUnder": "≤ {n}",
+      "reset": "Reset",
+      "open": "Filters",
+      "apply": "Show results"
+    },
+    "sort": {
+      "label": "Sort",
+      "recommend": "Recommended",
+      "priceAsc": "Price: low to high",
+      "moqAsc": "MOQ: low to high"
+    },
+    "empty": {
+      "title": "No matching products",
+      "desc": "Try fewer filters, or describe your need with smart match."
+    }
+  },
+  "product": {
+    "priceTier": "Price tiers",
+    "tierQty": "≥ {n}",
+    "moq": "Min. order",
+    "specs": "Specifications",
+    "shipFrom": "Ships from",
+    "certified": "Platform verified",
+    "inquiry": "Send inquiry",
+    "favorite": "Save",
+    "favorited": "Saved",
+    "similar": "Similar products",
+    "supplierPage": "Visit supplier page",
+    "relatedVideo": "Factory audit video",
+    "gallery": "Product media",
+    "notFound": "Product not found"
+  },
+  "supplier": {
+    "overview": "Company overview",
+    "rating": "Rating",
+    "since": "Founded",
+    "yearsExporting": "Export experience",
+    "yearsUnit": "{n} yrs",
+    "mainCategories": "Main categories",
+    "factoryVideos": "Factory audit videos",
+    "products": "Products",
+    "contact": "Contact supplier",
+    "follow": "Follow",
+    "following": "Following",
+    "followed": "Following (demo)",
+    "unfollowed": "Unfollowed",
+    "inquiry": "Send inquiry",
+    "verified": "Verified supplier",
+    "country": "Location",
+    "notFound": "Supplier not found"
+  },
+  "match": {
+    "title": "Smart match",
+    "subtitle": "Describe your need in one line — AI matches goods to you",
+    "placeholder": "e.g. Waterproof building materials shippable to Kazakhstan, 2 containers per month",
+    "examplesTitle": "Try these needs",
+    "examples": {
+      "e1": "Waterproof building materials shippable to Kazakhstan, 2 containers per month",
+      "e2": "5000 sets of solar street lights for Russia",
+      "e3": "Household plastic goods from Vietnam, trial order 500 pcs",
+      "e4": "Knitted fabric with export certification"
+    },
+    "start": "Start matching",
+    "analyzing": "Understanding your need…",
+    "identified": "Identified",
+    "parsed": {
+      "industry": "Industry",
+      "country": "Country",
+      "quantity": "Quantity",
+      "keyword": "Keyword"
+    },
+    "score": "Match",
+    "reasonsTitle": "Why it matches",
+    "reasons": {
+      "industry": "Specializes in {industry}",
+      "country": "Ships to {country}",
+      "verified": "Verified supplier",
+      "video": "Has factory video",
+      "keyword": "Matched: {kw}",
+      "rating": "Rating {rating}"
+    },
+    "resultsTitle": "Found {n} high-match suppliers for you",
+    "fallbackTitle": "Need not precisely parsed — recommending trusted suppliers",
+    "viewSupplier": "Profile",
+    "viewVideos": "Videos",
+    "inquiry": "Inquiry",
+    "rfqToggle": "Prefer a form? Post a structured RFQ",
+    "rfq": {
+      "industry": "Industry",
+      "country": "Target country",
+      "qty": "Quantity",
+      "specs": "Specs / requirements",
+      "targetPrice": "Target price (optional)",
+      "deadline": "Deadline (optional)",
+      "submit": "Post RFQ",
+      "success": "RFQ posted (demo)",
+      "safeNote": "Demo form — no bank cards / IDs or sensitive data collected."
+    },
+    "supply": {
+      "title": "Buyer needs matched to you",
+      "subtitle": "Seller view: these buyers are looking for your goods",
+      "budget": "Budget",
+      "qty": "Quantity",
+      "respond": "Respond / contact buyer",
+      "success": "Response sent (demo)"
+    }
+  },
+  "discover": {
+    "tab": {
+      "recommend": "For you",
+      "factory": "Factories",
+      "line": "Lines",
+      "test": "Testing",
+      "live": "Live"
+    },
+    "actions": {
+      "like": "Like",
+      "favorite": "Save",
+      "share": "Share",
+      "inquiry": "Send inquiry",
+      "supplier": "Supplier page",
+      "product": "Product",
+      "contact": "Contact supplier"
+    },
+    "empty": "Nothing in this category yet",
+    "share": { "copied": "Link copied (demo)" },
+    "live": { "badge": "LIVE", "viewers": "{n} watching" },
+    "inquiry": {
+      "title": "Send inquiry",
+      "forSupplier": "Supplier",
+      "product": "Product",
+      "qty": "Quantity",
+      "qtyPlaceholder": "e.g. 5000",
+      "price": "Target price (optional)",
+      "pricePlaceholder": "e.g. $2.5 / pc",
+      "country": "Delivery country",
+      "message": "Message",
+      "messagePlaceholder": "Add your needs, specs, lead time…",
+      "submit": "Send inquiry",
+      "cancel": "Cancel",
+      "qtyRequired": "Please enter a quantity",
+      "loginRequired": "Please sign in to send an inquiry",
+      "success": "Inquiry sent (demo)",
+      "safeNote": "Demo form — no bank cards / IDs or sensitive data collected."
+    },
+    "supplyHint": {
+      "cta": "Contact supplier",
+      "note": "Seller view: browse peers' content and learn showcase tactics.",
+      "success": "Contact request sent (demo)"
+    },
+    "uploadCta": "Upload my factory video"
+  },
+  "footer": {
+    "tagline": "A video-driven B2B cross-border digital trade platform connecting China with Eurasia and global markets.",
+    "colPlatform": "Platform",
+    "colResources": "Resources",
+    "colAbout": "About & Contact",
+    "platform": {
+      "discover": "Discover",
+      "market": "Market",
+      "match": "Match",
+      "trade": "Trade & Delivery",
+      "workspace": "Workspace"
+    },
+    "resources": {
+      "events": "Events",
+      "news": "News",
+      "help": "Help Center"
+    },
+    "about": {
+      "about": "About us",
+      "contact": "Contact",
+      "join": "Join us"
+    },
+    "contactAddr": "Address: [placeholder] Hong Kong",
+    "contactEmail": "Email: [placeholder] info@example.com",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2026 HK Euro-Asia International Association",
+    "icp": "[placeholder] License"
+  }
+}

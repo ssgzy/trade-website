@@ -2,10 +2,16 @@
 .DS_Store
 
 node_modules
+frontend/node_modules
+frontend/.next
+backend/target
 docker-recovery/frontend-app/node_modules
 docker-recovery/trade-images.tar
+.playwright-cli
+output
+recovered
+video
 
 claude-history
 tmp
 *.log
-

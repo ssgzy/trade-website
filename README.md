@@ -2,15 +2,16 @@
 
 Recovered working copy for the Eurasia cross-border B2B trade platform.
 
-This repository was rebuilt from local Docker images and project memory after the original Google Drive folder was recovered empty. It is not yet a clean source-code reconstruction. It is organized so the app can be inspected, run from recovered artifacts, and gradually converted back into editable source.
+This repository was rebuilt from local Docker images and project memory after the original Google Drive folder was recovered empty. Editable source has now been reconstructed under `backend/` and `frontend/`, while the recovered runtime artifacts remain preserved under `docker-recovery/` for comparison and fallback.
 
 ## Current Status
 
-- Frontend runtime recovered from `trade-frontend:prod`.
-- Backend runtime recovered from `trade-backend:prod`.
+- Frontend source reconstructed under `frontend/` as a Next.js App Router project.
+- Backend source reconstructed under `backend/` as a Spring Boot 3 / JPA / JWT project.
+- Frontend runtime recovered from `trade-frontend:prod` and preserved.
+- Backend runtime recovered from `trade-backend:prod` and preserved.
 - Project memory and implementation notes preserved under `docs/memory/`.
-- Docker Compose added so the recovered app can run with Postgres.
-- Original source tree is still missing and should be reconstructed in later commits.
+- Docker Compose now builds from reconstructed source with Postgres.
 
 ## Repository Layout
 
@@ -20,6 +21,12 @@ This repository was rebuilt from local Docker images and project memory after th
 ├── docker/
 │   ├── backend.Dockerfile
 │   └── frontend.Dockerfile
+├── backend/
+│   ├── pom.xml
+│   └── src/
+├── frontend/
+│   ├── package.json
+│   └── app/
 ├── docker-recovery/
 │   ├── backend-app.jar
 │   └── frontend-app/
@@ -44,6 +51,7 @@ This repository was rebuilt from local Docker images and project memory after th
 
 Committed:
 
+- Reconstructed editable frontend and backend source trees.
 - Frontend standalone build output needed to inspect and run the recovered Next.js app.
 - Backend executable jar and extracted backend resources such as `application.yml`, seed JSON, Maven metadata, and class list.
 - Deployment files and recovery notes.
@@ -54,6 +62,31 @@ Not committed:
 - `docker-recovery/trade-images.tar`, because it is a large local transfer artifact.
 - `node_modules/`, because it should be reinstalled or restored by Docker/runtime setup.
 - Raw Claude JSONL transcript files, because they can contain private local context.
+
+## Run From Source Locally
+
+Backend:
+
+```bash
+cd backend
+docker compose up -d
+mvn spring-boot:run
+```
+
+Frontend:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:3000
+http://localhost:8080/api/health
+```
 
 ## Run With Docker Compose
 
@@ -90,6 +123,22 @@ Change `JWT_SECRET` and `ADMIN_PASSWORD` before exposing this publicly.
 
 ## Raspberry Pi Deployment
 
+For public deployment on the Raspberry Pi, use the production-oriented Compose file:
+
+```bash
+cp .env.pi.example .env.pi
+# edit .env.pi first
+docker compose --env-file .env.pi -f docker-compose.pi.yml up -d --build
+```
+
+Then route your Cloudflare Tunnel or reverse proxy like this:
+
+```text
+trade.your-domain.com -> http://127.0.0.1:3010
+```
+
+See `docs/raspberry-pi-deploy.md` for full steps.
+
 The local recovery directory also contains `docker-recovery/trade-images.tar`. It is intentionally ignored by git because it is large. To deploy the exact recovered images to the Pi:
 
 ```bash
@@ -107,8 +156,6 @@ See `docs/deployment.md` for details.
 
 ## Next Recovery Steps
 
-1. Reconstruct frontend source under `frontend/` from Claude history and recovered Next.js chunks.
-2. Reconstruct backend source under `backend/` from the jar, Maven metadata, extracted resources, and memory notes.
-3. Replace runtime-artifact Dockerfiles with source-build Dockerfiles.
-4. Add tests and CI once the editable source tree is restored.
-
+1. Add focused automated tests for backend auth/resource ownership and frontend API adapters.
+2. Compare reconstructed pages against the recovered standalone UI and close visual gaps where needed.
+3. Upgrade Next.js from the recovered `15.1.6` version after a dedicated compatibility pass.

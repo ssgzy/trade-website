@@ -44,7 +44,7 @@ frontend:
   image: trade-frontend:prod
 ```
 
-### Option B: Build From Committed Artifacts
+### Option B: Build From Reconstructed Source
 
 Clone this repository on the Pi:
 
@@ -54,7 +54,7 @@ cd trade-website
 docker compose up -d --build
 ```
 
-This rebuilds runtime images from the committed backend jar and frontend standalone output.
+This rebuilds runtime images from the reconstructed `backend/` and `frontend/` source trees. The recovered jar and standalone frontend remain available under `docker-recovery/` for reference.
 
 ## Security Before Public Exposure
 
@@ -67,4 +67,3 @@ POSTGRES_PASSWORD
 ```
 
 The recovered notes mention demo credentials such as `admin/admin`; those are for local recovery only.
-

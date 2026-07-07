@@ -1,0 +1,6 @@
+[
+  {"id":"o1","title":"高精度注塑结构件 · 出口哈萨克斯坦","productId":"p1","supplierId":"s1","buyerCountry":"KZ","stage":"shipping","amount":"¥48.6万","qty":"120,000 件"},
+  {"id":"o2","title":"IP66 LED 路灯 · 莫斯科项目","productId":"p2","supplierId":"s2","buyerCountry":"RU","stage":"quote","amount":"¥126万","qty":"2,000 套"},
+  {"id":"o3","title":"全棉针织面料 · 塔什干长约","productId":"p4","supplierId":"s4","buyerCountry":"UZ","stage":"completed","amount":"¥72万","qty":"50,000 米"},
+  {"id":"o4","title":"五金工具组套 · 迪拜海外仓","productId":"p5","supplierId":"s5","buyerCountry":"AE","stage":"settlement","amount":"¥31万","qty":"8,000 套"}
+]

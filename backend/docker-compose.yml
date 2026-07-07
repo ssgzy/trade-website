@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: trade_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: trade_platform
+      POSTGRES_USER: trade
+      POSTGRES_PASSWORD: trade
+    ports:
+      - "5432:5432"
+    volumes:
+      - trade_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trade -d trade_platform"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  trade_pgdata:

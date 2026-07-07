@@ -23,21 +23,31 @@ The frontend artifact is a Next.js standalone production output. It contains com
 
 The backend artifact is a Spring Boot executable jar. Extracted resources and class listings are under `recovered/backend/`.
 
-## Known Gaps
+## Source Reconstruction
 
-- Original frontend `app/`, `components/`, `lib/`, `data/`, and config source files are not fully restored.
-- Original backend Java source files are not restored yet.
-- `trade-images.tar` is intentionally not committed because it is too large for normal GitHub use.
-- Raw assistant transcripts are not committed because they can contain private local context.
-
-## Best Next Step
-
-Use the recovered runtime to keep the system deployable, then rebuild clean source directories incrementally:
+Editable source has been rebuilt under:
 
 ```text
 frontend/
 backend/
 ```
 
-The memory files under `docs/memory/` contain the highest-signal implementation notes for that reconstruction.
+The reconstruction is API- and workflow-oriented rather than a byte-for-byte decompilation. It uses the recovered manifests, Maven metadata, class list, seed JSON, and memory notes to restore the project as a maintainable source tree.
 
+Verified locally:
+
+```text
+backend: mvn -DskipTests package
+frontend: npm run typecheck && npm run build
+```
+
+## Known Gaps
+
+- `trade-images.tar` is intentionally not committed because it is too large for normal GitHub use.
+- Raw assistant transcripts are not committed because they can contain private local context.
+- The frontend visual implementation is a clean reconstruction and may differ from the recovered compiled UI in smaller details.
+- Automated tests and CI still need to be added.
+
+## Best Next Step
+
+Use the reconstructed source as the active development path. Keep `docker-recovery/` as the reference artifact until visual parity and automated coverage are sufficient.
